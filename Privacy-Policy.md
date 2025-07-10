@@ -1,6 +1,9 @@
 <h1>Privacy Policy </h1>
+<h3><b>App Name:</b> Bus Info App</h3>
+<h3><b>Created by:</b> Alan M L Tong</h3>
+<br></br>
 <p>Last updated: July 10, 2025</p>
-<p>This Privacy Policy for the **Bus Info App** created by **Alan M L Tong** describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
+<p>This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You.</p>
 <p>We use Your Personal data to provide and improve the Service. By using the Service, You agree to the collection and use of information in accordance with this Privacy Policy. This Privacy Policy has been created with the help of the <a href="https://www.freeprivacypolicy.com/free-privacy-policy-generator/" target="_blank">Free Privacy Policy Generator</a>.</p>
 <h1>Interpretation and Definitions</h1>
 <h2>Interpretation</h2>
